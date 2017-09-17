@@ -6,5 +6,5 @@ Welcome to the Strive wiki!
 * [Wireframes](https://github.com/aldahir15/Strive/wiki/Wireframes)
 * [Component Hierarchy](https://github.com/aldahir15/Strive/wiki/Component-Hierarchy)
 * [Sample State](https://github.com/aldahir15/Strive/wiki/Sample-State)
-* [Routes](#)
+* [Routes](https://github.com/aldahir15/Strive/wiki/Routes-(API-Endpoints))
 * [DB Schema](#)
