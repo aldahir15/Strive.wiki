@@ -5,6 +5,6 @@ Welcome to the Strive wiki!
 * [MVP List](https://github.com/aldahir15/Strive/wiki/MVP-List)
 * [Wireframes](https://github.com/aldahir15/Strive/wiki/Wireframes)
 * [Component Hierarchy](https://github.com/aldahir15/Strive/wiki/Component-Hierarchy)
-* [Sample State](#)
+* [Sample State](https://github.com/aldahir15/Strive/wiki/Sample-State)
 * [Routes](#)
 * [DB Schema](#)
