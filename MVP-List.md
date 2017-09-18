@@ -1,3 +1,6 @@
+* User Creation
+* Hosting on Heroku
+* Production of a README
 * Creating Routes
 * Saving Workouts
 * Workout Feed
