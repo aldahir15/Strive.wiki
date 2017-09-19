@@ -46,19 +46,7 @@
       }
     },
 
-    friends: {
-      23: {
-        id: 23,
-        username: "coolguy23",
-        image_url: '#',
-        level: 1
-      },
-      50: {
-        id: 50,
-        username: "IWorkoutALot",
-        image_url: '#',
-        level: 100
-      }
+    friends_id: 5 //This points to a key to an array which contains all friends for this person.
     },
 
     events: {
