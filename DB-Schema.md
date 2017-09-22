@@ -31,6 +31,8 @@
 | description   | string        |
 | author_id     | integer       |
 | calendar_id   | integer       |
+| time          | integer       |
+| dayornight    | string        |
     * Event
 
 | Name          | type          |
